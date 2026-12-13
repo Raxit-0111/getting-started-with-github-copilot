@@ -46,10 +46,10 @@ document.addEventListener("DOMContentLoaded", () => {
                           class="delete-participant"
                           data-activity="${encodeURIComponent(name)}"
                           data-email="${encodeURIComponent(participant)}"
-                          aria-label="Unregister ${safeParticipant}"
-                          title="Unregister participant"
+                          aria-label="Delete ${safeParticipant}"
+                          title="Delete participant"
                         >
-                          <span aria-hidden="true">🗑️</span>
+                          Delete
                         </button>
                       </li>
                     `;
