@@ -165,3 +165,4 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 // Participants list: shows signed-up students with an unregister button
 // Participants list: shows signed-up students with an unregister button
+// participants
