@@ -21,8 +21,9 @@ document.addEventListener("DOMContentLoaded", () => {
         activityCard.className = "activity-card";
 
         const spotsLeft = details.max_participants - details.participants.length;
+        const participantCount = details.participants.length;
         const participantItems =
-          details.participants.length > 0
+          participantCount > 0
             ? details.participants
                 .map(
                   (participant) => {
@@ -38,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         })[character]
                     );
                     return `
-                      <li>
+                      <li class="participant-item">
                         <span class="participant-email">${safeParticipant}</span>
                         <button
                           type="button"
@@ -47,7 +48,9 @@ document.addEventListener("DOMContentLoaded", () => {
                           data-email="${encodeURIComponent(participant)}"
                           aria-label="Unregister ${safeParticipant}"
                           title="Unregister participant"
-                        >🗑️</button>
+                        >
+                          <span aria-hidden="true">🗑️</span>
+                        </button>
                       </li>
                     `;
                   }
@@ -61,7 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <p><strong>Schedule:</strong> ${details.schedule}</p>
           <p><strong>Availability:</strong> ${spotsLeft} spots left</p>
           <div class="participants-section">
-            <strong>Participants:</strong>
+            <strong>Participants (${participantCount})</strong>
             <ul class="participants-list">
               ${participantItems}
             </ul>
