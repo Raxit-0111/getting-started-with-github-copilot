@@ -163,3 +163,4 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+// Participants list: shows signed-up students with an unregister button
